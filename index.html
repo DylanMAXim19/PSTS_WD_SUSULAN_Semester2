@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MySusulanKisah</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <style>
+        /* Smooth Scrolling */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Navbar Styling */
+        .navbar {
+            background-color: #212529;
+        }
+
+        /* Hero Section Styling */
+        .hero-section {
+            background-image: url('https://plus.unsplash.com/premium_photo-1725943391743-294870a347e2?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+            background-size: cover;
+            background-position: center;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+
+        /* Kotak gelap pembungkus teks utama */
+        .hero-box {
+            background-color: rgba(0, 0, 0, 0.65);
+            padding: 3rem 4rem;
+            border-radius: 12px;
+            text-align: center;
+            color: white;
+            max-width: 800px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3); 
+        }
+
+        /* Animasi Denyut (Pulse) */
+        @keyframes pulse-animation {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+
+        .btn-pulse {
+            animation: pulse-animation 2s infinite ease-in-out;
+            display: inline-block;
+        }
+
+        .content-section {
+            padding: 80px 0;
+        }
+
+        .badge-popover {
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container-fluid px-4">
+            <a class="navbar-brand fw-bold" href="#">MySusulanKisah</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link disabled" href="#" tabindex="-1" aria-disabled="true">Disabled Menu</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="javascript:void(0)" id="navbarDropdown1" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Layanan
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdown1">
+                            <li><a class="dropdown-item" href="#">Web Design</a></li>
+                            <li><a class="dropdown-item" href="#">SEO</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="javascript:void(0)" id="navbarDropdown2" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            Produk
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdown2">
+                            <li><a class="dropdown-item" href="#">Aplikasi</a></li>
+                            <li><a class="dropdown-item" href="#">Template</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Cari sesuatu..." aria-label="Search">
+                    <button class="btn btn-outline-light" type="submit">Search</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero-section">
+        <div class="hero-box" data-aos="fade-up" data-aos-duration="1000">
+            <h1 class="fw-bold mb-3">Selamat Datang di MySusulanKisah saya</h1>
+            <p class="fs-5 mb-4">Literally sama aja tapi versi susulan buat nambahin nilai, lagi lagi silahkan pencet "Kapan Yah" ketika kapan yah</p>
+            <a href="#" class="btn btn-primary btn-lg px-4 rounded-pill btn-pulse">Kapan yah</a>
+        </div>
+    </section>
+
+    <section class="content-section bg-white" id="materi">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6 mb-4 mb-md-0" data-aos="fade-right" data-aos-duration="1000">
+                    <img src="https://images3.alphacoders.com/140/thumb-1920-1401614.png" alt="Coding Laptop" class="img-fluid rounded shadow-sm">
+                </div>
+                <div class="col-md-6" data-aos="fade-left" data-aos-duration="1000">
+                    <h2 class="fw-bold d-flex align-items-center gap-2">
+                        Gimana sih rasanya MyKisah?
+                        <span class="badge bg-danger fs-6 badge-popover" data-bs-toggle="popover" data-bs-placement="top" data-bs-title="Info Popover" data-bs-content="Fun fact: Penulis website ini punya Kapan yah Sindrome">Fun Fact</span>
+                    </h2>
+                    <p class="text-muted mt-3">
+                        MyKisah itu rasanya kebanyakan manis manis gula gitulah pokoknya (AWAS DIABETES), tetapi tergantung bagaimana anda merasakan dan mengalami nya karena tiap orang spesial dan tiap orang tentu mengalami MyKisah dengan cara nya masing masing. apakah km mau?
+                    </p>
+                    <a href="#" class="btn btn-outline-dark mt-2">Ak jg mw</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="content-section bg-light" id="faq">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6 mb-4 mb-md-0" data-aos="fade-up" data-aos-duration="1000">
+                    <h2 class="fw-bold">FAQ (Pertanyaan Umum)</h2>
+                    <p class="text-muted">Temukan jawaban dari pertanyaan yang sering ditanyakan di bawah ini.</p>
+                    <button class="btn btn-success mb-4">Hubungi Tim Kami</button>
+                    
+                    <div class="accordion" id="accordionFAQ">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingOne">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                                    Apa tujuan Dylan menulis MyKisah sebagai materi disini??
+                                </button>
+                            </h2>
+                            <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#accordionFAQ">
+                                <div class="accordion-body text-muted">
+                                    Karna saya gabut + kaum kapan yah. (btw kan katanya kata kata adalah doa, amin dehh cihuyy)
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingTwo">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                                    apasih pentingnya Mykisah?
+                                </button>
+                            </h2>
+                            <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#accordionFAQ">
+                                <div class="accordion-body text-muted">
+                                    MyKisah sangat penting bagi yang membutuhkan terutama orang orang yang sedang mengalami depresi berat karena dapat mempercepat kinerja dopamine mereka agar mereka bahagia
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingThree">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                                    Apakah Dylan punya MyKisah??
+                                </button>
+                            </h2>
+                            <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#accordionFAQ">
+                                <div class="accordion-body text-muted">
+                                    amin in aja dulu (aamiin)
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6" data-aos="zoom-in" data-aos-duration="1000">
+                    <img src="https://i.pinimg.com/736x/da/e3/ff/dae3ff17e646a2d3f1a04c9871956a4b.jpg" alt="Team Work" class="img-fluid rounded shadow-sm">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white text-center py-5">
+        <div class="container">
+            <h4 class="fw-bold mb-4">Hubungi Saya</h4>
+            <div class="d-flex justify-content-center gap-3 mb-4">
+                <a href="mailto:dylanmaxim19@gmail.com" class="btn btn-light"><i class="bi bi-envelope-fill me-2"></i>Kirim Email</a>
+                <a href="https://wa.me/081219157758" class="btn btn-success"><i class="bi bi-whatsapp me-2"></i>Chat WhatsApp</a>
+            </div>
+            <div class="mb-4">
+                <span class="me-3">Ikuti Saya:</span>
+                <a href="https://instagram.com/dylanmaxim19" class="text-white text-decoration-none fs-5 me-2"><i class="bi bi-instagram"></i></a>
+                <a href="https://youtube.com/@dylanmaxim19" class="text-white text-decoration-none fs-5"><i class="bi bi-youtube"></i></a>
+            </div>
+            <p class="mb-0 text-secondary" style="font-size: 0.9rem;">&copy; 2026 DylanYMS. Hak Cipta Dilindungi.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script>
+        // 1. Inisialisasi AOS
+        AOS.init({
+            once: true,
+            offset: 100
+        });
+
+        // 2. Inisialisasi Popover
+        const popoverTriggerList = document.querySelectorAll('[data-bs-toggle="popover"]')
+        const popoverList = [...popoverTriggerList].map(popoverTriggerEl => new bootstrap.Popover(popoverTriggerEl))
+    </script>
+</body>
+</html>
